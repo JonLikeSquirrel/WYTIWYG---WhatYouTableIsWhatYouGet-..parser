@@ -3,6 +3,9 @@
 
 <!-- TO DO: add more details about me later -->
 
+<h1> foobar1 </h1>
+<h2> foobar2 </h2>
+
 
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="YOUR-DARKMODE-IMAGE">
