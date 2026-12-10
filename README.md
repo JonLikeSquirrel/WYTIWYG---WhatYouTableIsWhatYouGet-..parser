@@ -8,25 +8,16 @@
   </span>
   <br><span>//&nbsp;.&nbsp;impractically spec-tactical</span>
   <span>
+
 </h1>
-<br>
-<br>
-<br>
 
-
-	.. Post it here later. **is like a 'wysiwyg' but one pass nested language parsing
-	this is the jist of it, need to fully document and also convert parts for c and JS so the 
-	   same function wrappers in these four `_1,_2,_3,_4` can be pasted between c or js with never 
-	   having to re-table anything ever
-
-     _1. reserve enumerated table slot
-
-     _2. when extentions are known, and which table to parse for those file extentions an array of tables can be used to pick the tbale that matches the extention
-
-     _3. declare the tables to the enerated slot that was reserved
-
-     _4. list the "parse jobs" or whatever with the commands to pick how the folder or file is handled or not handled when the parser runs the tables to make the token scope depth multi language nesting support flat easily traversable compact tape output
-
+! is like a 'wysiwyg' but one pass nested.. not complete yet, eventually.
+language parsing this is the jist of it, need to fully document and also convert parts for c and JS so the 
+same stuff can be pasted between c or js with never having to re-table anything ever
+<br>_1. reserve enumerated table slot
+<br>_2. when extensions are known, and which table to parse for those file extensions an array of tables can be used to pick the table that matches the extension
+<br>_3. declare the tables to the enumerated slot that was reserved
+<br>_4. list the "parse jobs" or whatever with the commands to pick how the folder or file is handled or not handled when the parser runs the tables to make the token scope depth multi language nesting support flat easily traversable compact tape output
 
 	//    | _1
 	//    v
