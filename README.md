@@ -1,4 +1,4 @@
-<b>
+<h1>
 <span>
   <span>
   <span>
@@ -6,17 +6,16 @@
   </span>
   <sup>What.You.Table.Is.What.You.Get</sup>
   </span>
-  <br><span>//&nbsp;_&nbsp;impractically spec-tactical</span>
+  <br><span>//&nbsp;.&nbsp;impractically spec-tactical</span>
   <span>
-</b>
+</h1>
 <br>
 <br>
-... post it here later. **is like a 'wysiwyg' but one pass nested language parsing
 <br>
-  <br>
 
 
-	.. this is the jist of it, need to fully document and also convert parts for c and JS so the 
+	.. Post it here later. **is like a 'wysiwyg' but one pass nested language parsing
+	this is the jist of it, need to fully document and also convert parts for c and JS so the 
 	   same function wrappers in these four `_1,_2,_3,_4` can be pasted between c or js with never 
 	   having to re-table anything ever
 
