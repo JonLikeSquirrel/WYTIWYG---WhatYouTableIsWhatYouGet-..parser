@@ -1,8 +1,30 @@
 GitHub makes 0 sense. 🤷‍♂️ **im gonna keep committing this until done.. commit, commit, commit.
+like this could not be any way less counter intuitive, freaking markup. like. ick.
 
 ## Concept
 
 WYTIWYG uses enumerated table slots, extension-based table selection, and configurable parse jobs to determine how files and folders are handled.
+
+Each table is Language analogous to grammar and composed of 2 outer indexable groupings, the outmost being the "conditional grouping" with the inner being "move grouping" which contains a bag of symbols that have a conditional selection if the option to check if the symbol has repeated more or less times then the last time that the repeat of the symbol was checked (to maintain when the stack indents, or dedents) and when no python conditional if present it will simply take on match, so the key list is ordered to retain the conditional requirement of those symbols most likely being the "space symbol" only 1 symbol can maintain "indent/dedent - tracking" the rest of it stacks, and stacks on stacks, python is the only exception that I had to add support for so thats enough (I hate python, but this can parse python or be expressed to parse for python).
+
+
+
+<pre><code>
+
+GAtT - graph array
+CAtT - conditional array
+MAtT - move array
+KOtT - key object
+
+<br>GAtT_ARRAY[] = {
+<br>    MAtT_ARRAY[]= {
+<br>        MAtT_ARRAY[]= {
+<br>            ((KOtT_ARRAY[]){ KEY_STRING, INDENT/DEDENT/NODENT_STRING, GAtT_ADDRESS, OPCODE_STRING, CAtT_NegIDX, MAtT_NegIDX })
+<br>        }
+<br>    }
+<br>}
+</code></pre>
+
 
 ### Parsing workflow
 
