@@ -24,7 +24,7 @@ WYTIWYG uses enumerated table slots, extension-based table selection, and config
 | ..folder or is file    | --     | --     | bubble true     | "enable"     |
 | bubble off    | --     | remove table     | bubble false     | "flacid"     |
 | bubble on    | --     | remove table     | bubble true     | "bubble"     |
-
+..anything that has no table defined will not be parsed, when the parser builds the list of files and the tables to parse on the files with.
 
 
 ## Intended output
